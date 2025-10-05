@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Quiz: 10 Utos ni Apolinario Mabini at Mabiníng Mandirigma</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h2 { color: #2c3e50; }
+        .question { margin-bottom: 15px; }
+        .result { margin-top: 20px; font-weight: bold; }
+        button { margin-top: 20px; padding: 10px 20px; }
+    </style>
+</head>
+<body>
+    <h2>Interactive Quiz: 10 Utos ni Apolinario Mabini at Mabiníng Mandirigma</h2>
+    <form id="quizForm">
+        <!-- Multiple Choice Questions -->
+        <div class="question">
+            <p>1. Ano ang pangunahing mensahe ng unang utos ni Mabini?</p>
+            <input type="radio" name="q1" value="A"> A. Paggalang sa magulang<br>
+            <input type="radio" name="q1" value="B"> B. Pag-ibig sa Diyos at puri<br>
+            <input type="radio" name="q1" value="C"> C. Pag-aaral ng kasaysayan<br>
+            <input type="radio" name="q1" value="D"> D. Paglilingkod sa bayan
+        </div>
+        <div class="question">
+            <p>2. Ayon sa ikalawang utos, saan nakikipag-usap ang Diyos sa tao?</p>
+            <input type="radio" name="q2" value="A"> A. Sa simbahan<br>
+            <input type="radio" name="q2" value="B"> B. Sa pamahalaan<br>
+            <input type="radio" name="q2" value="C"> C. Sa konsiyensya<br>
+            <input type="radio" name="q2" value="D"> D. Sa aklat ng panalangin
+        </div>
+        <div class="question">
+            <p>3. Ano ang hinihikayat sa ikatlong utos?</p>
+            <input type="radio" name="q3" value="A"> A. Pagpapakasal<br>
+            <input type="radio" name="q3" value="B"> B. Pag-aaral at pagsisikap<br>
+            <input type="radio" name="q3" value="C"> C. Paglalakbay<br>
+            <input type="radio" name="q3" value="D"> D. Pag-aalay ng buhay
+        </div>
+        <div class="question">
+            <p>4. Sa ikaapat na utos, ano ang dapat ibigin higit sa sarili?</p>
+            <input type="radio" name="q4" value="A"> A. Diyos<br>
+            <input type="radio" name="q4" value="B"> B. Bayan<br>
+            <input type="radio" name="q4" value="C"> C. Pamilya<br>
+            <input type="radio" name="q4" value="D"> D. Kaibigan
+        </div>
+        <div class="question">
+            <p>5. Ano ang layunin ng ikalimang utos?</p>
+            <input type="radio" name="q5" value="A"> A. Pagpapayaman<br>
+            <input type="radio" name="q5" value="B"> B. Pagsunod sa batas<br>
+            <input type="radio" name="q5" value="C"> C. Pagsusumikap para sa kaginhawaan ng bayan<br>
+            <input type="radio" name="q5" value="D"> D. Pagpapatawad
+        </div>
+        <div class="question">
+            <p>6. Ano ang binibigyang-diin ng ikaanim na utos?</p>
+            <input type="radio" name="q6" value="A"> A. Kalayaan ng bayan<br>
+            <input type="radio" name="q6" value="B"> B. Pagkakaisa ng pamilya<br>
+            <input type="radio" name="q6" value="C"> C. Pag-aaral ng relihiyon<br>
+            <input type="radio" name="q6" value="D"> D. Pagpapatawad sa kaaway
+        </div>
+        <div class="question">
+            <p>7. Ayon sa ikapitong utos, sino lamang ang dapat kilalaning may kapangyarihan?</p>
+            <input type="radio" name="q7" value="A"> A. Mga mayaman<br>
+            <input type="radio" name="q7" value="B"> B. Mga banyaga<br>
+            <input type="radio" name="q7" value="C"> C. Mga halal ng mamamayan<br>
+            <input type="radio" name="q7" value="D"> D. Mga pari
+        </div>
+        <div class="question">
+            <p>8. Ano ang tinutuligsa ng ikawalong utos?</p>
+            <input type="radio" name="q8" value="A"> A. Republika<br>
+            <input type="radio" name="q8" value="B"> B. Monarkiya<br>
+            <input type="radio" name="q8" value="C"> C. Demokrasya<br>
+            <input type="radio" name="q8" value="D"> D. Sosyalismo
+        </div>
+        <div class="question">
+            <p>9. Ano ang mensahe ng ikasiyam na utos?</p>
+            <input type="radio" name="q9" value="A"> A. Pag-ibig sa sarili<br>
+            <input type="radio" name="q9" value="B"> B. Pag-ibig sa kapwa<br>
+            <input type="radio" name="q9" value="C"> C. Pag-ibig sa Diyos<br>
+            <input type="radio" name="q9" value="D"> D. Pag-ibig sa kalikasan
+        </div>
+        <div class="question">
+            <p>10. Ano ang dapat itangi sa kapwa ayon sa ikasampung utos?</p>
+            <input type="radio" name="q10" value="A"> A. Kaibigan<br>
+            <input type="radio" name="q10" value="B"> B. Kababayan<br>
+            <input type="radio" name="q10" value="C"> C. Magulang<br>
+            <input type="radio" name="q10" value="D"> D. Guro
+        </div>
+
+        <!-- True or False Questions -->
+        <div class="question">
+            <p>11. Ang dulang Mabiníng Mandirigma ay isang steampunk musical na tumatalakay sa buhay ni Apolinario Mabini.</p>
+            <input type="radio" name="q11" value="T"> Tama<br>
+            <input type="radio" name="q11" value="F"> Mali
+        </div>
+        <div class="question">
+            <p>12. Ipinakita sa dula na si Mabini ay isang mandirigma sa larangan ng digmaan.</p>
+            <input type="radio" name="q12" value="T"> Tama<br>
+            <input type="radio" name="q12" value="F"> Mali
+        </div>
+        <div class="question">
+            <p>13. Sa kabila ng kanyang kapansanan, si Mabini ay naging punong tagapayo ni Emilio Aguinaldo.</p>
+            <input type="radio" name="q13" value="T"> Tama<br>
+            <input type="radio" name="q13" value="F"> Mali
+        </div>
+        <div class="question">
+            <p>14. Ang dulang ito ay nagpapakita ng kahinaan ni Mabini bilang dahilan ng kanyang kabiguan.</p>
+            <input type="radio" name="q14" value="T"> Tama<br>
+            <input type="radio" name="q14" value="F"> Mali
+        </div>
+        <div class="question">
+            <p>15. Layunin ng dula na ipakita ang kahalagahan ng prinsipyo, talino, at pagmamahal sa bayan.</p>
+            <input type="radio" name="q15" value="T"> Tama<br>
+            <input type="radio" name="q15" value="F"> Mali
+        </div>
+
+        <button type="button" onclick="checkAnswers()">Isumite</button>
+    </form>
+
+    <div class="result" id="result"></div>
+
+    <script>
+        function checkAnswers() {
+            const answers = {
+                q1: "B", q2: "C", q3: "B", q4: "B", q5: "C",
+                q6: "A", q7: "C", q8: "B", q9: "B", q10: "B",
+                q11: "T", q12: "F", q13: "T", q14: "F", q15: "T"
+            };
+            let score = 0;
+            for (let i = 1; i <= 15; i++) {
+                const q = document.querySelector(`input[name="q${i}"]:checked`);
+                if (q && q.value === answers[`q${i}`]) {
+                    score++;
+                }
+            }
+            document.getElementById("result").innerText = `Kabuuang Iskor: ${score} sa 15`;
+        }
+    </script>
+</body>
+</html>
